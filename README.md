@@ -189,3 +189,9 @@ Added newsletters/2026/november/index.html and its two self-contained image asse
 - Adds a new January calendar file; old historical calendar files remain.
 - Preserves the November financial dashboard and its reporting period; no new verified financial report was provided. Update it only when the new report has been supplied and reviewed.
 - GitHub Pages: extract this ZIP, upload its contents to the existing repository root, retain CNAME and existing site history, and commit. Do not upload the ZIP itself.
+
+
+## v3.26 — December Financial Health update
+- Updates the Treasurer's public financial dashboard using the December 2026 report (through November 30, 2026), with the same design and functional site navigation.
+- Refreshes the homepage financial teaser and the existing December newsletter financial reference. No exact dollar amounts, account numbers, private homeowner data, or source financial attachments are included.
+- Retains the January 13, 2027 Board meeting, parking reminders, December newsletter, previous newsletters, CNAME, and all other site content from v3.25.
