@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Carnelian Community//Board Meeting//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270113T190000-carnelian-board-meeting@carneliancommunity.com
+DTSTAMP:20261214T204000Z
+DTSTART:20270114T030000Z
+DTEND:20270114T040000Z
+SUMMARY:Carnelian HOA Board Meeting - General Session
+LOCATION:Carnelian Pool Area
+DESCRIPTION:General Session begins at 7:00 PM Pacific. Refer to official
+ notices on community bulletin boards for confirmed details.
+END:VEVENT
+END:VCALENDAR

@@ -179,3 +179,13 @@ Version 3.19: November 2026 Financial Health content refresh based on Treasurer 
 
 ## v3.23 — November 2026 newsletter
 Added newsletters/2026/november/index.html and its two self-contained image assets. Removed duplicate broken gate photo placeholders. Updated homepage, highlights and archive latest links. October and prior newsletters preserved.
+
+
+## v3.25 — December 2026 holiday newsletter and January Board meeting
+- Promotes the December newsletter in the homepage hero, latest update and Quick Access; preserves November and all earlier newsletter pages and archive links.
+- Adds new optimized seasonal header illustration and reuses existing community images.
+- Reinforces Wednesday street parking restrictions (noon–2 PM, including after sweeping), on the homepage, parking page and December newsletter.
+- Updates the upcoming Board meeting to Wednesday, January 13, 2027; retains the existing session times, pool/Zoom location and calendar button. Removes Agenda Coming Soon and Meeting Details buttons and directs owners to official community bulletin-board notices. Existing past agenda remains available.
+- Adds a new January calendar file; old historical calendar files remain.
+- Preserves the November financial dashboard and its reporting period; no new verified financial report was provided. Update it only when the new report has been supplied and reviewed.
+- GitHub Pages: extract this ZIP, upload its contents to the existing repository root, retain CNAME and existing site history, and commit. Do not upload the ZIP itself.
