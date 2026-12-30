@@ -195,3 +195,15 @@ Added newsletters/2026/november/index.html and its two self-contained image asse
 - Updates the Treasurer's public financial dashboard using the December 2026 report (through November 30, 2026), with the same design and functional site navigation.
 - Refreshes the homepage financial teaser and the existing December newsletter financial reference. No exact dollar amounts, account numbers, private homeowner data, or source financial attachments are included.
 - Retains the January 13, 2027 Board meeting, parking reminders, December newsletter, previous newsletters, CNAME, and all other site content from v3.25.
+
+
+## v3.27 — December 30 special newsletter
+- Adds a focused special issue covering Wednesday street sweeping and related parking citation suspensions during forecast rain and designated holidays.
+- Links to the special issue from the homepage Wednesday reminder, newsletter archive and parking page. Clarifies that the regular Wednesday restriction applies unless a suspension has been confirmed.
+- Retains the December regular newsletter, financial dashboard, January Board meeting and all other website pages and assets unchanged.
+
+
+## v3.28 — Clarified standing holiday and rain procedure
+- Revises the December 30 special newsletter to confirm Bryant has already notified both contractors.
+- Removes the weekly confirmation requirement and explains dismissal of Wednesday street-sweeping-related citations issued in error on holiday or rain-forecast Wednesdays.
+- Aligns the homepage and parking page with the standing procedure; preserves all other community information, including the December financial dashboard and January 13 meeting.
